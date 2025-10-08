@@ -1,0 +1,47 @@
+Aula 1:
+Tópicos da aula
+● Classes de componentes gráficos;
+● Desenvolvimento de UI no NetBeans;
+● Conceitos introdutórios sobre orientação a objetos.
+● Eventos em componentes;
+
+swing = biblioteca gráfica java - apps desktop
+biblioteca organizada no pacote javax.swing
+//revisar palette 
+
+encadeamento (chaining)
+cria o objeto e chama o método set Visible
+  public static void main(String[] args) {
+    TelaPrincipal tp = new TelaPrincipal();
+    tp.setVisible(true);
+  }
+  public static void main(String[] args) {
+    new TelaPrincipal().setVisible(true);
+
+configurando eventos : 
+ex: btnFechar
+System.out(0);
+
+modificadores de acesso: public, private, clasee.
+retornos: void, primitivo, classe.
+Pascal case: ex - TelaPrincipal
+Camel case: ex - telaPrincipal
+Snake Case: ex - TELA_PRINCIPAL
+
+Classe e Objeto
+● Uma classe é a planta da casa:
+– Classe é um arquivo .java com as características definidas pelo programador: campos (variáveis) e
+métodos.
+● O objeto é a casa construída:
+– Podemos criar quantos objetos forem necessários, a partir da mesma classe.
+● Como criar um objeto (instanciar um objeto):
+<nome da classe> <nome do objeto> = new <método construtor>
+– Exemplo: Pessoa p = new Pessoa()
+● Ao criar um objeto, podemos executar seus métodos:
+– p.setNome(“João”); p.getNome(); pessoaController.salvar(p);
+
+classe abstrata: não permite criar objetos, só permite executar os métodos (static)
+- utiliza-se o nome da classe ao invés do nome do objeto: ex-Msg.bomDia(); Printer.print(f); System.exit(0);
+
+se o JFrame não aparecer na tela, falta configurar o método main para exibi-lo.
+concatenar: +
